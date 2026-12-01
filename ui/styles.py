@@ -73,7 +73,3 @@ def load_global_styles():
     </style>
     """, unsafe_allow_html=True)
 
-    st.markdown(
-        '<div id="developer-watermark">Developed by :- Vedant Shedekar</div>',
-        unsafe_allow_html=True
-    )
