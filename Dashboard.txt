@@ -1,0 +1,28 @@
+vendor_master_audit/
+│
+├── app.py                       # Streamlit UI & page routing only
+│
+├── core/
+│   ├── __init__.py
+│   ├── rules.py                 # apply_rules + cross exceptions
+│   ├── severity.py              # severity, risk scoring
+│   ├── validators.py            # PAN, GST, email, contact
+│
+├── ui/
+│   ├── styles.py                # CSS + title + watermark
+│   ├── mapping_ui.py            # Dynamic column mapping UI
+│   ├── dashboard.py             # Dashboard + analytics
+│
+├── export/
+│   ├── excel.py                 # Single & bulk downloads
+│
+├── requests/
+│   ├── registry.py              # Exception request logic
+│
+├── utils/
+│   ├── helpers.py               # normalize, similarity, sanitize
+│
+├── data/
+│   └── exception_requests.csv
+│
+└── requirements.txt
